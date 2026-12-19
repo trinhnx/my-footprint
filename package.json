@@ -1,0 +1,12 @@
+{
+  "name": "traceclean",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TraceClean — privacy-first digital footprint scanner and GDPR cleanup helper",
+  "scripts": {
+    "dev": "npx serve . -l 4173",
+    "start": "npx serve . -l 4173",
+    "relay": "node relay/server.mjs"
+  }
+}

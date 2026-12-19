@@ -1,0 +1,1254 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TraceClean — Footprint Scanner &amp; GDPR Cleanup</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0486b3a0b7b8d653===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#1B6E3D',
+        'warning': '#B45309',
+        'light-primary': '#005454',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D6E6E',
+        'light-on-primary-container': '#9DEDEC',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#743C1D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#915332',
+        'light-on-tertiary-container': '#FFD8C6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF9',
+        'light-on-background': '#181C1C',
+        'light-surface': '#F7FAF9',
+        'light-surface-dim': '#D7DBDA',
+        'light-surface-bright': '#F7FAF9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F3',
+        'light-surface-container': '#EBEEEE',
+        'light-surface-container-high': '#E6E9E8',
+        'light-surface-container-highest': '#E0E3E2',
+        'light-on-surface': '#181C1C',
+        'light-surface-variant': '#DAE5E4',
+        'light-on-surface-variant': '#3E4948',
+        'light-outline': '#6E7979',
+        'light-outline-variant': '#BEC9C8',
+        'light-inverse-surface': '#2D3131',
+        'light-inverse-on-surface': '#EEF1F0',
+        'light-inverse-primary': '#84D4D3',
+        'dark-primary': '#84D4D3',
+        'dark-on-primary': '#003737',
+        'dark-primary-container': '#0D6E6E',
+        'dark-on-primary-container': '#9DEDEC',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB692',
+        'dark-on-tertiary': '#532205',
+        'dark-tertiary-container': '#915332',
+        'dark-on-tertiary-container': '#FFD8C6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101414',
+        'dark-on-background': '#E0E3E2',
+        'dark-surface': '#101414',
+        'dark-surface-dim': '#101414',
+        'dark-surface-bright': '#363A3A',
+        'dark-surface-container-lowest': '#0B0F0F',
+        'dark-surface-container-low': '#181C1C',
+        'dark-surface-container': '#1C2020',
+        'dark-surface-container-high': '#272B2B',
+        'dark-surface-container-highest': '#313635',
+        'dark-on-surface': '#E0E3E2',
+        'dark-surface-variant': '#3E4948',
+        'dark-on-surface-variant': '#BEC9C8',
+        'dark-outline': '#889392',
+        'dark-outline-variant': '#3E4948',
+        'dark-inverse-surface': '#E0E3E2',
+        'dark-inverse-on-surface': '#2D3131',
+        'dark-inverse-primary': '#016A6A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bitter"', 'sans-serif'],
+        'headline': ['"Bitter"', 'sans-serif'],
+        'title': ['"Albert Sans"', 'sans-serif'],
+        'body': ['"Albert Sans"', 'sans-serif'],
+        'label': ['"Albert Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation / Trust Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shield_person</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">TraceClean</span>
+            <span data-i18n="headerSubtitle" data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">OSINT Footprint &amp; GDPR Erasure</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant">
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Client network active" class="inline-block w-2.5 h-2.5 rounded-full bg-success"></span>
+            <span data-i18n="clientNetworkBadge" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Client-Network: Browser Mode</span>
+          </div>
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">lock</span>
+            <span data-i18n="zeroPiiBadge" data-design-text-token="label-md" class="font-body text-label-md">Zero PII Logged</span>
+          </div>
+          <div class="inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant p-gutter-xs" role="group" aria-label="Language selector">
+            <span class="material-symbols-outlined text-label-lg text-light-on-surface-variant pl-gutter-xs pr-gutter-xs" aria-hidden="true">language</span>
+            <button id="lang-en" type="button" data-lang="en" class="lang-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">EN</span>
+            </button>
+            <button id="lang-vi" type="button" data-lang="vi" class="lang-btn px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface font-body text-label-sm transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">VI</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-md sm:px-page-margin py-gutter-xl flex flex-col gap-section">
+
+      <!-- Centered Hero Scanner Section -->
+      <section aria-labelledby="scanner-heading" class="max-w-3xl w-full mx-auto flex flex-col items-center text-center gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 id="scanner-heading" data-i18n="heroTitle" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+            See where your email or phone is exposed—and clean up your trace.
+          </h1>
+          <p data-i18n="heroSubtitle" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-2xl mx-auto">
+            Checks platforms from your own network and pairs matches with direct deletion links or GDPR Article 17 templates.
+          </p>
+        </div>
+
+        <!-- Scanner Input Card -->
+        <div class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg text-left flex flex-col gap-gutter-md">
+          <!-- Identifier Type & Execution Mode Row -->
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="inline-flex rounded bg-light-surface-container-low p-gutter-xs border border-light-outline-variant" role="tablist" aria-label="Identifier type">
+              <span id="client-network-dot" data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Client network active" class="inline-block w-2.5 h-2.5 rounded-full bg-success"></span>
+              <span data-i18n="inputHintTop" class="font-body text-label-md text-light-on-surface-variant">Email or phone number — auto-detected</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm min-w-0 max-w-full">
+              <label for="network-mode" class="font-body text-label-md text-light-on-surface-variant shrink-0">
+                <span data-i18n="executionLabel" data-design-text-token="label-md">Execution:</span>
+              </label>
+              <select id="network-mode" class="min-w-0 max-w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-body text-label-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="extension" data-i18n="modeExtension">Client-Network (Browser checks)</option>
+                <option value="browser" data-i18n="modeBrowser">Browser Only (CORS-safe checks)</option>
+                <option value="relay" data-i18n="modeRelay">Stateless Edge Relay (Zero-log)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Input + Primary CTA Row -->
+          <form id="scan-form" class="flex flex-col sm:flex-row items-stretch sm:items-end gap-gutter-md">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex-1 flex flex-col gap-gutter-xs">
+              <span id="identifier-label" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Email or phone number to audit</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="absolute left-3 text-light-on-surface-variant flex items-center pointer-events-none">
+                  <span id="identifier-icon" class="material-symbols-outlined text-title-md">person_search</span>
+                </span>
+                <input id="identifier-input" type="text" value="" placeholder="name@example.com or +1 415 555 0192" autocomplete="off" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </div>
+            </label>
+
+            <!-- COMPONENT: button-primary -->
+            <button id="scan-submit-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">radar</span>
+              <span data-i18n="scanButton" data-design-text-token="label-lg">Scan Footprint</span>
+            </button>
+          </form>
+
+          <!-- Consent & Status Note -->
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+            <span id="scan-status-text" data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">
+              Ready. Run a self-audit — nothing leaves your browser unless you use the optional relay.
+            </span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">
+              holehe + justdelete.me
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Summary Metrics Strip -->
+      <section aria-label="Scan summary" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-i18n="metricChecked" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Platforms Checked</h2>
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">travel_explore</span>
+          </header>
+          <p id="metric-checked-val" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">0</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-i18n="metricFound" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Accounts Found</h2>
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">person_search</span>
+          </header>
+          <p id="metric-found" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">0</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-i18n="metricEasy" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Easy Self-Serve</h2>
+            <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">check_circle</span>
+          </header>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">4</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-i18n="metricGdpr" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">GDPR Email Needed</h2>
+            <span class="material-symbols-outlined text-title-md text-light-error" aria-hidden="true">gavel</span>
+          </header>
+          <p id="metric-gdpr-val" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">0</p>
+        </article>
+      </section>
+
+      <!-- Results Filter & Platform Grid -->
+      <section aria-labelledby="results-heading" class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="results-heading" data-i18n="resultsHeading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Discovered Footprint &amp; Cleanup Paths
+            </h2>
+            <p data-i18n="resultsSubtitle" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Sorted by cleanup readiness. Mark accounts cleaned as you go—progress stays in your browser.
+            </p>
+          </div>
+
+          <button id="clear-session-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete_sweep</span>
+            <span data-i18n="clearSession" data-design-text-token="label-md">Clear Local Session</span>
+          </button>
+        </div>
+
+        <!-- Filter Chips & Search Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter by deletion difficulty">
+            <button type="button" data-filter="all" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-md transition-colors duration-state-change">
+              <span data-i18n="filterAll" data-design-text-token="label-md">All (45)</span>
+            </button>
+            <button type="button" data-filter="easy" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-md hover:bg-light-surface-variant transition-colors duration-state-change">
+              <span data-i18n="filterEasy" data-design-text-token="label-md">Easy (23)</span>
+            </button>
+            <button type="button" data-filter="medium" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-md hover:bg-light-surface-variant transition-colors duration-state-change">
+              <span data-i18n="filterMedium" data-design-text-token="label-md">Medium (12)</span>
+            </button>
+            <button type="button" data-filter="hard" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-md hover:bg-light-surface-variant transition-colors duration-state-change">
+              <span data-i18n="filterHard" data-design-text-token="label-md">Hard · GDPR (10)</span>
+            </button>
+          </div>
+
+          <label class="relative flex items-center w-full sm:w-72">
+            <span class="sr-only">Filter platforms by name</span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input id="platform-search" type="search" placeholder="Filter platforms..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-xs font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </label>
+        </div>
+
+        <!-- 2-Column Platform Cards Grid -->
+        <div id="platform-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Rendered by scanner engine -->
+        </div>
+
+      </section>
+
+      <!-- Catalog: browse by category / add custom site -->
+      <section aria-labelledby="catalog-heading" class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="catalog-heading" data-i18n="catalogHeading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Platform directory</h2>
+            <p data-i18n="catalogSubtitle" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Browse 2,600+ platforms by category (sourced from the open-source justdeleteme directory) or add any website you want to check.</p>
+          </div>
+          <span id="catalog-source" class="font-body text-label-sm text-light-on-surface-variant">Source: jdm-contrib/justdeleteme</span>
+        </div>
+
+        <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-col sm:flex-row gap-gutter-md items-stretch sm:items-end">
+            <label class="flex-1 flex flex-col gap-gutter-xs">
+              <span data-i18n="catalogSearchLabel" class="font-body text-label-md text-light-on-surface">Find a platform</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">travel_explore</span>
+                <input id="catalog-search" type="search" placeholder="Search by name or domain (e.g. linkedin, discord.com)..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </div>
+            </label>
+            <label class="sm:w-64 flex flex-col gap-gutter-xs">
+              <span data-i18n="catalogCategoryLabel" class="font-body text-label-md text-light-on-surface">Category</span>
+              <select id="catalog-category" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="all">All categories</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-gutter-md items-stretch sm:items-end border-t border-light-outline-variant pt-gutter-md">
+            <label class="flex-1 flex flex-col gap-gutter-xs">
+              <span data-i18n="customSiteLabel" class="font-body text-label-md text-light-on-surface">Add a website to scan</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">add_link</span>
+                <input id="custom-site-input" type="text" placeholder="https://example.com" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </div>
+            </label>
+            <button id="add-custom-site-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span data-i18n="addSiteBtn">Add to scan list</span>
+            </button>
+          </div>
+          <p id="custom-site-msg" class="font-body text-label-sm text-light-on-surface-variant" aria-live="polite"></p>
+
+          <div id="catalog-results" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-sm"></div>
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span id="catalog-count" class="font-body text-label-sm text-light-on-surface-variant"></span>
+            <button id="catalog-load-more" type="button" class="hidden inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-md hover:bg-light-surface-container-low">Show more</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">
+          TraceClean · Built on open-source OSINT &amp; justdelete.me patterns
+        </span>
+        <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">
+          For personal privacy self-audits only. All checks run locally in your browser session.
+        </span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Slide-Over GDPR Article 17 Request Drawer -->
+  <div id="gdpr-drawer-backdrop" hidden class="fixed inset-0 z-50 flex justify-end bg-light-inverse-surface/40">
+    <aside role="dialog" aria-modal="true" aria-labelledby="gdpr-drawer-title" class="w-full max-w-lg min-h-screen bg-light-surface-container-lowest border-l border-light-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-lg overflow-y-auto">
+      <div class="flex flex-col gap-gutter-lg">
+        <header class="flex items-start justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="gdpr-drawer-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              GDPR Erasure Request
+            </h2>
+            <p id="gdpr-drawer-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Article 17 Right to Erasure template
+            </p>
+          </div>
+          <button id="close-gdpr-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close GDPR drawer" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <div class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Recipient Privacy / DPO Email</span>
+            <input id="gdpr-to-input" type="email" readonly class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Email Subject</span>
+            <input id="gdpr-subject-input" type="text" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Erasure Request Body</span>
+            <textarea id="gdpr-body-input" rows="10" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface"></textarea>
+          </label>
+        </div>
+      </div>
+
+      <footer class="flex flex-wrap items-center justify-end gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+        <button id="copy-gdpr-btn" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+          <span id="copy-gdpr-label" data-design-text-token="label-lg">Copy Email Text</span>
+        </button>
+        <a id="mailto-gdpr-link" href="mailto:" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+          <span data-design-text-token="label-lg">Open in Mail App</span>
+        </a>
+      </footer>
+    </aside>
+  </div>
+
+  <!-- Centered Scan Progress Dialog -->
+  <div id="scan-progress-dialog" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-inverse-surface/40">
+    <section role="dialog" aria-modal="true" aria-labelledby="scan-progress-title" class="w-full max-w-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+      <header class="flex items-start justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <div class="w-10 h-10 rounded bg-light-surface-variant text-light-primary flex items-center justify-center shrink-0">
+            <span id="scan-progress-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">radar</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <h2 id="scan-progress-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Scanning Footprint...
+            </h2>
+            <p id="scan-dialog-target" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">—</p>
+          </div>
+        </div>
+        <span id="scan-progress-pct" data-design-text-token="title-lg" class="font-mono text-title-lg text-light-primary tabular-nums shrink-0">
+          0%
+        </span>
+      </header>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="scan-progress-bar-track">
+          <div id="scan-progress-bar-fill" class="h-full rounded-full bg-light-primary transition-all duration-state-change" style="width: 0%;"></div>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <span id="scan-current-site" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">
+            Checking: instagram.com
+          </span>
+          <span id="scan-counters" data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant tabular-nums">
+            0 / 45 checked · 0 found
+          </span>
+        </div>
+      </div>
+
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+        <button id="cancel-scan-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Cancel</span>
+        </button>
+      </footer>
+    </section>
+  </div>
+
+  <script type="module">
+    import { PLATFORMS, runScan, validateIdentifier, summarizeResults } from './public/scanner.mjs';
+
+    const platformGrid = document.getElementById('platform-grid');
+    const filterChips = Array.from(document.querySelectorAll('.filter-chip'));
+    const platformSearch = document.getElementById('platform-search');
+    const catalogSearch = document.getElementById('catalog-search');
+    const catalogCategory = document.getElementById('catalog-category');
+    const catalogResults = document.getElementById('catalog-results');
+    const catalogCount = document.getElementById('catalog-count');
+    const catalogLoadMore = document.getElementById('catalog-load-more');
+    const customSiteInput = document.getElementById('custom-site-input');
+    const addCustomSiteBtn = document.getElementById('add-custom-site-btn');
+    const customSiteMsg = document.getElementById('custom-site-msg');
+    const scanForm = document.getElementById('scan-form');
+    const scanStatusText = document.getElementById('scan-status-text');
+    const scanProgressDialog = document.getElementById('scan-progress-dialog');
+    const scanDialogTarget = document.getElementById('scan-dialog-target');
+    const scanCurrentSite = document.getElementById('scan-current-site');
+    const scanCounters = document.getElementById('scan-counters');
+    const scanProgressIcon = document.getElementById('scan-progress-icon');
+    const scanProgressTitle = document.getElementById('scan-progress-title');
+    const scanProgressPct = document.getElementById('scan-progress-pct');
+    const scanProgressBarTrack = document.getElementById('scan-progress-bar-track');
+    const scanProgressBarFill = document.getElementById('scan-progress-bar-fill');
+    const cancelScanBtn = document.getElementById('cancel-scan-btn');
+    const scanSubmitBtn = document.getElementById('scan-submit-btn');
+    const identifierLabel = document.getElementById('identifier-label');
+    const identifierIcon = document.getElementById('identifier-icon');
+    const identifierInput = document.getElementById('identifier-input');
+    const identifierHint = document.getElementById('identifier-hint');
+    const networkMode = document.getElementById('network-mode');
+    const metricChecked = document.getElementById('metric-checked-val');
+    const metricFound = document.getElementById('metric-found');
+    const clearSessionBtn = document.getElementById('clear-session-btn');
+    const gdprBackdrop = document.getElementById('gdpr-backdrop');
+    const closeGdprBtn = document.getElementById('close-gdpr-btn');
+    const gdprSubtitle = document.getElementById('gdpr-drawer-subtitle');
+    const gdprToInput = document.getElementById('gdpr-to-input');
+    const gdprSubjectInput = document.getElementById('gdpr-subject-input');
+    const gdprBodyInput = document.getElementById('gdpr-body-input');
+    const copyGdprBtn = document.getElementById('copy-gdpr-btn');
+    const copyGdprLabel = document.getElementById('copy-gdpr-label');
+    const mailtoGdprLink = document.getElementById('mailto-gdpr-link');
+    const langButtons = document.querySelectorAll('.lang-btn');
+
+    const i18n = {
+      en: {
+        headerSubtitle: 'OSINT Footprint & GDPR Erasure',
+        clientNetworkBadge: 'Client-Network: Browser Mode',
+        zeroPiiBadge: 'Zero PII Logged',
+        heroTitle: 'See where your email or phone is exposed—and clean up your trace.',
+        heroSubtitle: 'Checks public registration signals from your own network and pairs every match with direct deletion links or GDPR Article 17 templates. No identifiers are stored on a server.',
+        executionLabel: 'Execution:',
+        modeBrowser: 'Browser (real public checks)',
+        modeRelay: 'Local Relay (optional, zero-log)',
+        identifierLabel: 'Email or phone number to audit',
+        emailLabel: 'Email address to audit',
+        phoneLabel: 'Phone number to audit',
+        inputHintTop: 'Email or phone number — auto-detected',
+        hintAuto: 'Processed in browser memory only — never logged. Email or phone auto-detected.',
+        hintEmail: 'Email detected. Processed in browser memory only — never logged.',
+        hintPhone: 'Phone number detected. Processed in browser memory only — never logged.',
+        scanButton: 'Scan Footprint',
+        scanningButton: 'Scanning...',
+        metricChecked: 'Platforms Checked',
+        metricFound: 'Accounts Found',
+        metricEasy: 'Easy Self-Serve',
+        metricGdpr: 'GDPR Email Needed',
+        resultsHeading: 'Discovered Footprint & Cleanup Paths',
+        resultsSubtitle: 'Real checks run where possible (e.g. Gravatar, GitHub public email). Others are marked inconclusive/manual so you never get a false “clean”. Progress stays in your browser.',
+        catalogHeading: 'Platform directory',
+        catalogSubtitle: 'Browse 2,600+ platforms by category (sourced from the open-source justdeleteme directory) or add any website you want to check.',
+        catalogSearchLabel: 'Find a platform',
+        catalogCategoryLabel: 'Category',
+        customSiteLabel: 'Add a website to scan',
+        addSiteBtn: 'Add to scan list',
+        allCategories: 'All categories',
+        showMore: 'Show more',
+        addSiteOk: 'Added to your scan list.',
+        addSiteExists: 'This site is already in your scan list.',
+        addSiteInvalid: 'Enter a valid website (e.g. example.com).',
+        customBadge: 'Custom',
+        clearSession: 'Clear Local Session',
+        filterAll: 'All ({n})',
+        filterFound: 'Found ({n})',
+        filterEasy: 'Easy ({n})',
+        filterMedium: 'Medium ({n})',
+        filterHard: 'Hard · GDPR ({n})',
+        searchPlaceholder: 'Filter platforms...',
+        markCleaned: 'Mark cleaned',
+        cleaned: 'Cleaned',
+        deleteAccount: 'Delete Account',
+        draftGdpr: 'Draft GDPR Email',
+        scanDoneTitle: 'Scan complete — {checked} / {total} endpoints checked',
+        scanRunningTitle: 'Scanning endpoints — ',
+        checkingPrefix: 'Checking: ',
+        lastCheckedPrefix: 'Last checked: ',
+        statusIdle: 'Ready. Run a self-audit — nothing leaves your browser unless you use the optional relay.',
+        statusCleared: 'Local session cleared · No PII stored on server',
+        statusInvalid: 'Enter a valid email address or phone number to scan.',
+        found: 'Found',
+        notFound: 'No public signal',
+        inconclusive: 'Inconclusive',
+        manual: 'Manual check',
+        rateLimited: 'Rate-limited',
+        error: 'Error',
+        notScanned: 'Not scanned',
+        evidence: 'Evidence',
+        noEvidence: 'No public signal detected. This is not proof of absence.',
+        copy: 'Copy Email Text',
+        copied: 'Copied!',
+        relayHint: 'Relay mode needs the local relay running (npm run relay).',
+      },
+      vi: {
+        headerSubtitle: 'Kiểm tra Dấu vết OSINT & Xóa dữ liệu GDPR',
+        clientNetworkBadge: 'Mạng Client: Chế độ Trình duyệt',
+        zeroPiiBadge: 'Không lưu dữ liệu cá nhân',
+        heroTitle: 'Kiểm tra nơi email hoặc số điện thoại bị lộ—và xóa dấu vết của bạn.',
+        heroSubtitle: 'Kiểm tra tín hiệu đăng ký công khai từ chính mạng của bạn và gắn kèm liên kết xóa hoặc mẫu email GDPR Điều 17. Không lưu định danh trên máy chủ.',
+        executionLabel: 'Thực thi:',
+        modeBrowser: 'Trình duyệt (kiểm tra công khai thực)',
+        modeRelay: 'Relay cục bộ (tùy chọn, zero-log)',
+        identifierLabel: 'Email hoặc số điện thoại cần kiểm tra',
+        emailLabel: 'Địa chỉ email cần kiểm tra',
+        phoneLabel: 'Số điện thoại cần kiểm tra',
+        inputHintTop: 'Email hoặc số điện thoại — tự nhận dạng',
+        hintAuto: 'Chỉ xử lý trong bộ nhớ trình duyệt — không ghi log. Tự nhận dạng email hoặc số điện thoại.',
+        hintEmail: 'Đã nhận dạng email. Chỉ xử lý trong bộ nhớ trình duyệt — không ghi log.',
+        hintPhone: 'Đã nhận dạng số điện thoại. Chỉ xử lý trong bộ nhớ trình duyệt — không ghi log.',
+        scanButton: 'Quét Dấu vết',
+        scanningButton: 'Đang quét...',
+        metricChecked: 'Nền tảng đã quét',
+        metricFound: 'Tài khoản tìm thấy',
+        metricEasy: 'Xóa trực tiếp',
+        metricGdpr: 'Cần email GDPR',
+        resultsHeading: 'Dấu vết phát hiện & Hướng dẫn dọn dẹp',
+        resultsSubtitle: 'Chỉ xác nhận khi có tín hiệu thực (vd: Gravatar, GitHub). Còn lại đánh dấu chưa kết luận/thủ công để tránh báo “sạch” sai. Tiến độ lưu trên trình duyệt.',
+        catalogHeading: 'Danh mục nền tảng',
+        catalogSubtitle: 'Duyệt 2.600+ nền tảng theo danh mục (nguồn: thư mục mã nguồn mở justdeleteme) hoặc thêm bất kỳ website nào bạn muốn kiểm tra.',
+        catalogSearchLabel: 'Tìm nền tảng',
+        catalogCategoryLabel: 'Danh mục',
+        customSiteLabel: 'Thêm website để quét',
+        addSiteBtn: 'Thêm vào danh sách quét',
+        allCategories: 'Tất cả danh mục',
+        showMore: 'Xem thêm',
+        addSiteOk: 'Đã thêm vào danh sách quét.',
+        addSiteExists: 'Website này đã có trong danh sách quét.',
+        addSiteInvalid: 'Nhập website hợp lệ (vd: example.com).',
+        customBadge: 'Tùy chỉnh',
+        clearSession: 'Xóa phiên cục bộ',
+        filterAll: 'Tất cả ({n})',
+        filterFound: 'Tìm thấy ({n})',
+        filterEasy: 'Dễ ({n})',
+        filterMedium: 'Trung bình ({n})',
+        filterHard: 'Khó · GDPR ({n})',
+        searchPlaceholder: 'Lọc theo tên nền tảng...',
+        markCleaned: 'Đánh dấu đã dọn',
+        cleaned: 'Đã dọn',
+        deleteAccount: 'Xóa tài khoản',
+        draftGdpr: 'Soạn email GDPR',
+        scanDoneTitle: 'Quét hoàn tất — Đã kiểm tra {checked} / {total} trang',
+        scanRunningTitle: 'Đang quét các trang — ',
+        checkingPrefix: 'Đang kiểm tra: ',
+        lastCheckedPrefix: 'Trang cuối: ',
+        statusIdle: 'Sẵn sàng. Tự kiểm tra — không gửi định danh đi đâu trừ khi bạn bật relay cục bộ.',
+        statusCleared: 'Đã xóa phiên cục bộ · Không lưu dữ liệu trên máy chủ',
+        statusInvalid: 'Nhập email hoặc số điện thoại hợp lệ để quét.',
+        found: 'Đã tìm thấy',
+        notFound: 'Không có tín hiệu công khai',
+        inconclusive: 'Chưa kết luận',
+        manual: 'Kiểm tra thủ công',
+        rateLimited: 'Giới hạn tần suất',
+        error: 'Lỗi',
+        notScanned: 'Chưa quét',
+        evidence: 'Bằng chứng',
+        noEvidence: 'Không thấy tín hiệu công khai. Đây không phải bằng chứng chắc chắn là không có tài khoản.',
+        copy: 'Sao chép nội dung',
+        copied: 'Đã sao chép!',
+        relayHint: 'Chế độ relay cần chạy relay cục bộ (npm run relay).',
+      }
+    };
+
+    function detectDefaultLanguage() {
+      try { const saved = localStorage.getItem('traceclean_lang'); if (saved === 'en' || saved === 'vi') return saved; } catch {}
+      try {
+        const navLang = (navigator.language || '').toLowerCase();
+        const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+        if (navLang.startsWith('vi') || tz === 'Asia/Ho_Chi_Minh' || tz === 'Asia/Saigon' || tz === 'Asia/Hanoi') return 'vi';
+      } catch {}
+      return 'en';
+    }
+
+    let currentLang = detectDefaultLanguage();
+    let currentMode = 'auto'; // 'auto' | 'email' | 'phone'
+    let activeFilter = 'all';
+    let scanAbort = null;
+    let lastScan = null; // { resultsById: { [id]: {status,evidence} } }
+
+    // --- Catalog (fetched from open-source JustDeleteMe directory, local copy) ---
+    let catalogIndex = null;      // {categories:[{name,count,file}]}
+    let catalogEntries = [];      // loaded entries
+    let catalogLoadedCats = new Set();
+    let catalogVisible = 40;
+    const CUSTOM_KEY = 'traceclean_custom_platforms';
+
+    function loadCustomPlatforms() { try { return JSON.parse(localStorage.getItem(CUSTOM_KEY) || '[]'); } catch { return []; } }
+    function saveCustomPlatforms(list) { try { localStorage.setItem(CUSTOM_KEY, JSON.stringify(list)); } catch {} }
+    let customPlatforms = loadCustomPlatforms();
+
+    function platformIdFromName(name) {
+      return 'custom-' + String(name).toLowerCase().replace(/https?:\/\//g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,50);
+    }
+
+    function normalizeDomain(input) {
+      let s = String(input||'').trim();
+      if (!s) return '';
+      if (!/^https?:\/\//i.test(s)) s = 'https://' + s;
+      try { const u = new URL(s); return u.hostname.replace(/^www\./,''); } catch { return ''; }
+    }
+
+    function allPlatforms() {
+      // merge: base catalog + custom (custom wins by id)
+      const map = new Map();
+      for (const p of PLATFORMS) map.set(p.id, p);
+      for (const p of customPlatforms) map.set(p.id, p);
+      return Array.from(map.values());
+    }
+
+    async function loadCatalogIndex() {
+      if (catalogIndex) return catalogIndex;
+      const res = await fetch('./data/catalog/index.json');
+      catalogIndex = await res.json();
+      return catalogIndex;
+    }
+
+    async function loadCatalogCategory(catName) {
+      const idx = await loadCatalogIndex();
+      const cat = idx.categories.find(c => c.name === catName);
+      if (!cat || catalogLoadedCats.has(catName)) return;
+      const res = await fetch('./' + cat.file);
+      const items = await res.json();
+      for (const e of items) {
+        catalogEntries.push({ name: e.n, url: e.u, difficulty: e.d || 'hard', category: e.c, domain: e.dom || '', email: e.e || '', notes: e.t || '' });
+      }
+      catalogLoadedCats.add(catName);
+    }
+
+    async function loadAllCatalog() {
+      const idx = await loadCatalogIndex();
+      for (const c of idx.categories) await loadCatalogCategory(c.name);
+    }
+
+    function renderCatalog() {
+      const q = (catalogSearch.value || '').trim().toLowerCase();
+      const cat = catalogCategory.value || 'all';
+      let items = catalogEntries;
+      if (cat !== 'all') items = items.filter(e => e.category === cat);
+      if (q) items = items.filter(e => (e.name||'').toLowerCase().includes(q) || (e.domain||'').toLowerCase().includes(q));
+      if (!q && cat === 'all') {
+        // show category overview then top items
+        items = catalogEntries.slice(); // already loaded subset
+      }
+      const shown = items.slice(0, catalogVisible);
+      catalogResults.innerHTML = '';
+      for (const e of shown) {
+        const row = document.createElement('div');
+        row.className = 'rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm';
+        const badgeCls = e.difficulty === 'easy' ? 'bg-success text-light-on-primary' : (e.difficulty === 'medium' ? 'bg-warning text-light-on-primary' : 'bg-light-error-container text-light-on-error-container');
+        const badgeLabel = e.difficulty === 'easy' ? (currentLang==='vi'?'Dễ':'Easy') : (e.difficulty === 'medium' ? (currentLang==='vi'?'Trung bình':'Medium') : (currentLang==='vi'?'Khó':'Hard'));
+        row.innerHTML = `
+          <div class="min-w-0">
+            <div class="flex items-center gap-gutter-sm flex-wrap">
+              <span class="font-body text-title-md text-light-on-surface truncate">${escapeHtml(e.name)}</span>
+              <span class="inline-flex items-center px-gutter-xs py-0.5 rounded-full ${badgeCls} font-body text-label-sm">${escapeHtml(badgeLabel)}</span>
+            </div>
+            <p class="font-body text-label-sm text-light-on-surface-variant truncate">${escapeHtml(e.category)}${e.domain ? ' · ' + escapeHtml(e.domain) : ''}</p>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <button type="button" class="catalog-add-btn inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-body text-label-sm hover:bg-light-primary-container" data-name="${escapeAttr(e.name)}" data-url="${escapeAttr(e.url||'')}" data-difficulty="${escapeAttr(e.difficulty||'hard')}" data-category="${escapeAttr(e.category||'Other')}" data-email="${escapeAttr(e.email||'')}" data-notes="${escapeAttr(e.notes||'')}">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">add</span>
+              <span>${currentLang==='vi'?'Thêm':'Add'}</span>
+            </button>
+            <a href="${escapeAttr(e.url||'#')}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-8 h-8 rounded border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container" aria-label="Open">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>`;
+        catalogResults.appendChild(row);
+      }
+      catalogCount.textContent = `${Math.min(shown.length, items.length)} / ${items.length} ${currentLang==='vi'?'nền tảng':'platforms'}`;
+      catalogLoadMore.classList.toggle('hidden', shown.length >= items.length);
+      catalogLoadMore.textContent = t('showMore');
+      catalogResults.querySelectorAll('.catalog-add-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          addPlatformToScan({
+            name: btn.dataset.name,
+            url: btn.dataset.url,
+            difficulty: btn.dataset.difficulty,
+            category: btn.dataset.category,
+            gdprEmail: btn.dataset.email || null,
+            note: btn.dataset.notes || (currentLang==='vi'?'Đã thêm từ danh mục justdeleteme.':'Added from justdeleteme directory.'),
+            check: { type: 'manual' }
+          });
+        });
+      });
+    }
+
+    function addPlatformToScan(p) {
+      const id = platformIdFromName(p.name);
+      if (allPlatforms().some(x => x.id === id || x.name.toLowerCase() === p.name.toLowerCase())) {
+        customSiteMsg.textContent = t('addSiteExists');
+        return false;
+      }
+      const entry = {
+        id,
+        name: p.name,
+        category: p.category || 'Custom',
+        difficulty: p.difficulty || 'hard',
+        deleteUrl: p.url || '#',
+        gdprEmail: p.gdprEmail || null,
+        note: p.note || '',
+        check: p.check || { type: 'manual' },
+        custom: true
+      };
+      customPlatforms.push(entry);
+      saveCustomPlatforms(customPlatforms);
+      customSiteMsg.textContent = t('addSiteOk') + ` (${p.name})`;
+      renderPlatforms();
+      return true;
+    }
+
+    function t(key, vars={}) {
+      const dict = i18n[currentLang] || i18n.en;
+      let s = dict[key] ?? (i18n.en[key] ?? key);
+      for (const [k,v] of Object.entries(vars)) s = s.replaceAll(`{${k}}`, String(v));
+      return s;
+    }
+
+    function loadCleaned() { try { return JSON.parse(localStorage.getItem('traceclean_cleaned') || '{}'); } catch { return {}; } }
+    function saveCleaned(map) { try { localStorage.setItem('traceclean_cleaned', JSON.stringify(map)); } catch {} }
+    let cleanedState = loadCleaned();
+
+    function statusLabel(status) {
+      const map = { found:'found', not_found:'notFound', inconclusive:'inconclusive', manual:'manual', rate_limited:'rateLimited', error:'error', not_scanned:'notScanned' };
+      return t(map[status] || 'notScanned');
+    }
+
+    function statusClass(status) {
+      if (status === 'found') return 'text-success';
+      if (status === 'not_found') return 'text-light-on-surface-variant';
+      if (status === 'rate_limited') return 'text-warning';
+      if (status === 'manual') return 'text-light-primary';
+      if (status === 'error') return 'text-light-error';
+      if (status === 'not_scanned') return 'text-light-on-surface-variant';
+      return 'text-warning';
+    }
+
+    function difficultyBadge(d) {
+      if (d === 'easy') return { cls:'bg-success text-light-on-primary', label: currentLang==='vi'?'Dễ':'Easy' };
+      if (d === 'medium') return { cls:'bg-warning text-light-on-primary', label: currentLang==='vi'?'Trung bình':'Medium' };
+      return { cls:'bg-light-error-container text-light-on-error-container', label: currentLang==='vi'?'Khó · GDPR':'Hard · GDPR' };
+    }
+
+    function getResult(id) { return lastScan && lastScan.resultsById[id] ? lastScan.resultsById[id] : { status: 'not_scanned', evidence: null }; }
+
+    function renderPlatforms() {
+      platformGrid.innerHTML = '';
+      for (const p of allPlatforms()) {
+        const r = getResult(p.id);
+        const badge = difficultyBadge(p.difficulty);
+        const found = r.status === 'found';
+        const cleaned = !!cleanedState[p.id];
+        const evidence = r.evidence && (r.evidence.profile || r.evidence.login || r.evidence.reason) ? r.evidence : null;
+        const evidenceHtml = evidence
+          ? `<div class="mt-gutter-xs"><span class="font-body text-label-sm text-light-on-surface-variant">${t('evidence')}:</span> <span class="font-mono text-mono-sm text-light-on-surface">${escapeHtml(evidence.profile || evidence.login || evidence.reason || '')}</span></div>`
+          : (r.status === 'not_scanned'
+            ? `<div class="mt-gutter-xs"><span class="font-body text-label-sm text-light-on-surface-variant">${escapeHtml(currentLang==='vi' ? 'Chạy quét để kiểm tra tín hiệu công khai cho nền tảng này.' : 'Run a scan to check public signals for this platform.')}</span></div>`
+            : `<div class="mt-gutter-xs"><span class="font-body text-label-sm text-light-on-surface-variant">${escapeHtml(t('noEvidence'))}</span></div>`);
+
+        const actionBtn = p.difficulty === 'hard' && p.gdprEmail
+          ? `<button type="button" class="open-gdpr-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change" data-gdpr-platform="${escapeAttr(p.name)}" data-gdpr-email="${escapeAttr(p.gdprEmail)}">
+              <span data-design-text-token="label-md">${t('draftGdpr')}</span>
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">mail</span>
+            </button>`
+          : `<a href="${escapeAttr(p.deleteUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-md">${t('deleteAccount')}</span>
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">open_in_new</span>
+            </a>`;
+
+        const card = document.createElement('article');
+        card.className = 'platform-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md';
+        card.dataset.difficulty = p.difficulty;
+        card.dataset.name = (p.name + ' ' + p.category).toLowerCase();
+        card.dataset.status = r.status;
+        card.dataset.platformId = p.id;
+        card.innerHTML = `
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <div class="flex items-center gap-gutter-sm flex-wrap">
+                <h3 class="font-body text-title-lg text-light-on-surface">${escapeHtml(p.name)}</h3>
+                <span class="font-body text-label-sm ${statusClass(r.status)}">• ${escapeHtml(statusLabel(r.status))}</span>
+              </div>
+              <p class="font-body text-label-md text-light-on-surface-variant">${escapeHtml(p.category)}${found ? ' · ' + escapeHtml(currentLang==='vi'?'Đã phát hiện dấu hiệu công khai':'Public signal detected') : ''}</p>
+            </div>
+            <span role="status" class="shrink-0 inline-flex items-center px-gutter-sm py-gutter-xs rounded-full ${badge.cls} font-body text-label-sm">${escapeHtml(badge.label)}</span>
+          </header>
+          <div>
+            <p class="font-body text-body-md text-light-on-surface-variant">${escapeHtml(p.note)}</p>
+            ${evidenceHtml}
+          </div>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <button type="button" class="toggle-cleaned inline-flex items-center gap-gutter-xs font-body text-label-md ${cleaned ? 'text-success' : 'text-light-on-surface-variant hover:text-light-on-surface'}" data-platform="${escapeAttr(p.id)}">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">${cleaned ? 'check_circle' : 'radio_button_unchecked'}</span>
+              <span>${cleaned ? t('cleaned') : t('markCleaned')}</span>
+            </button>
+            ${actionBtn}
+          </footer>`;
+        platformGrid.appendChild(card);
+      }
+      wireCardActions();
+      applyFilters();
+      updateMetrics();
+    }
+
+    function escapeHtml(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+    function escapeAttr(s){ return escapeHtml(s).replace(/'/g,'&#39;'); }
+
+    function updateMetrics() {
+      const platforms = allPlatforms();
+      const total = platforms.length;
+      const found = platforms.filter(p => getResult(p.id).status === 'found');
+      const easy = found.filter(p => p.difficulty === 'easy').length;
+      const gdpr = found.filter(p => p.difficulty === 'hard').length;
+      const checkedCount = lastScan && lastScan.counts ? lastScan.counts.checked : 0;
+      if (metricChecked) metricChecked.textContent = String(checkedCount);
+      if (metricFound) metricFound.textContent = String(found.length);
+      const easyEl = document.getElementById('metric-easy-val');
+      const gdprEl = document.getElementById('metric-gdpr-val');
+      if (easyEl) easyEl.textContent = String(easy);
+      if (gdprEl) gdprEl.textContent = String(gdpr);
+      const chips = Array.from(document.querySelectorAll('.filter-chip'));
+      const byId = Object.fromEntries(chips.map(c => [c.dataset.filter, c]));
+      const setChip = (key, label) => { const c = byId[key]; if (!c) return; const sp=c.querySelector('span'); if(sp) sp.textContent = label; else c.textContent = label; };
+      setChip('all', t('filterAll', {n: total}));
+      setChip('found', t('filterFound', {n: found.length}));
+      setChip('easy', t('filterEasy', {n: platforms.filter(p=>p.difficulty==='easy').length}));
+      setChip('medium', t('filterMedium', {n: platforms.filter(p=>p.difficulty==='medium').length}));
+      setChip('hard', t('filterHard', {n: platforms.filter(p=>p.difficulty==='hard').length}));
+    }
+
+    function applyFilters() {
+      const query = platformSearch.value.trim().toLowerCase();
+      platformGrid.querySelectorAll('.platform-card').forEach((card) => {
+        const diff = card.dataset.difficulty;
+        const name = card.dataset.name || '';
+        const status = card.dataset.status;
+        let matchesDiff = true;
+        if (activeFilter === 'easy' || activeFilter === 'medium' || activeFilter === 'hard') matchesDiff = diff === activeFilter;
+        else if (activeFilter === 'found') matchesDiff = status === 'found';
+        else matchesDiff = true;
+        const matchesQuery = !query || name.includes(query);
+        card.hidden = !(matchesDiff && matchesQuery);
+      });
+    }
+
+    function wireCardActions() {
+      platformGrid.querySelectorAll('.toggle-cleaned').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-platform');
+          cleanedState[id] = !cleanedState[id];
+          saveCleaned(cleanedState);
+          renderPlatforms();
+        });
+      });
+      platformGrid.querySelectorAll('.open-gdpr-btn').forEach((btn) => {
+        btn.addEventListener('click', () => openGdprDrawer(btn.getAttribute('data-gdpr-platform'), btn.getAttribute('data-gdpr-email')));
+      });
+    }
+
+    function setActiveFilter(filter) {
+      activeFilter = filter;
+      Array.from(document.querySelectorAll('.filter-chip')).forEach((c) => {
+        const on = c.dataset.filter === filter;
+        c.className = on
+          ? 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-md transition-colors duration-state-change'
+          : 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-md hover:bg-light-surface-variant transition-colors duration-state-change';
+      });
+      applyFilters();
+    }
+
+    // filter chip clicks handled via delegation above
+    platformSearch.addEventListener('input', applyFilters);
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      try { localStorage.setItem('traceclean_lang', lang); } catch {}
+      langButtons.forEach((btn) => {
+        const isSelected = btn.getAttribute('data-lang') === lang;
+        btn.className = isSelected
+          ? 'lang-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm transition-colors duration-state-change'
+          : 'lang-btn px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface font-body text-label-sm transition-colors duration-state-change';
+      });
+      document.querySelectorAll('[data-i18n]').forEach((el) => { const key = el.getAttribute('data-i18n'); const val = (i18n[lang]||i18n.en)[key]; if (val) el.textContent = val; });
+      platformSearch.placeholder = t('searchPlaceholder');
+      const optBrowser = networkMode.querySelector('option[value="browser"]');
+      const optRelay = networkMode.querySelector('option[value="relay"]');
+      if (optBrowser) optBrowser.textContent = t('modeBrowser');
+      if (optRelay) optRelay.textContent = t('modeRelay');
+      const catSearchLbl = document.querySelector('[data-i18n="catalogSearchLabel"]');
+      const catCatLbl = document.querySelector('[data-i18n="catalogCategoryLabel"]');
+      const customLbl = document.querySelector('[data-i18n="customSiteLabel"]');
+      const addBtn = document.querySelector('[data-i18n="addSiteBtn"]');
+      const topHint = document.querySelector('[data-i18n="inputHintTop"]');
+      if (catSearchLbl) catSearchLbl.textContent = t('catalogSearchLabel');
+      if (catCatLbl) catCatLbl.textContent = t('catalogCategoryLabel');
+      if (customLbl) customLbl.textContent = t('customSiteLabel');
+      if (addBtn) addBtn.textContent = t('addSiteBtn');
+      if (topHint) topHint.textContent = t('inputHintTop');
+      if (catalogSearch) catalogSearch.placeholder = currentLang==='vi' ? 'Tìm theo tên hoặc tên miền (vd: linkedin, discord.com)...' : 'Search by name or domain (e.g. linkedin, discord.com)...';
+      if (customSiteInput) customSiteInput.placeholder = currentLang==='vi' ? 'https://vidu.com' : 'https://example.com';
+      if (catalogCategory && catalogCategory.options.length) catalogCategory.options[0].textContent = t('allCategories');
+      syncInputUi();
+      scanStatusText.textContent = t('statusIdle');
+      renderPlatforms();
+      renderCatalog();
+    }
+
+    langButtons.forEach((btn) => btn.addEventListener('click', () => applyLanguage(btn.getAttribute('data-lang'))));
+
+    function detectModeFromValue(v) {
+      const s = String(v || '').trim();
+      if (!s) return 'auto';
+      if (s.includes('@')) return 'email';
+      if (/^[+\d\s().-]+$/.test(s) && s.replace(/\D/g,'').length >= 6) return 'phone';
+      return 'auto';
+    }
+
+    function syncInputUi() {
+      const v = identifierInput.value;
+      const detected = detectModeFromValue(v);
+      currentMode = detected === 'auto' ? 'auto' : detected;
+      if (detected === 'phone') {
+        identifierIcon.textContent = 'call';
+        identifierLabel.textContent = t('phoneLabel');
+        identifierHint.textContent = t('hintPhone');
+      } else if (detected === 'email') {
+        identifierIcon.textContent = 'mail';
+        identifierLabel.textContent = t('emailLabel');
+        identifierHint.textContent = t('hintEmail');
+      } else {
+        identifierIcon.textContent = 'person_search';
+        identifierLabel.textContent = t('identifierLabel');
+        identifierHint.textContent = t('hintAuto');
+      }
+    }
+    identifierInput.addEventListener('input', syncInputUi);
+
+    // GDPR drawer
+    function openGdprDrawer(platform, email) {
+      const targetIdentifier = identifierInput.value.trim() || (currentLang==='vi' ? 'email-cua-ban@example.com' : 'your-email@example.com');
+      const isVi = currentLang === 'vi';
+      const subject = (isVi ? 'Yêu cầu xóa dữ liệu theo Điều 17 GDPR — ' : 'GDPR Article 17 Erasure Request — ') + targetIdentifier;
+      const body = isVi
+        ? `Kính gửi Bộ phận Bảo mật của ${platform},\n\nTheo Điều 17 của Quy định GDPR (Quyền được xóa bỏ), tôi yêu cầu xóa vĩnh viễn tài khoản và toàn bộ dữ liệu cá nhân liên kết với: ${targetIdentifier}.\n\nVui lòng xác nhận sau khi quá trình xóa hoàn tất.\n\nTrân trọng.`
+        : `Hello ${platform} Privacy Team,\n\nUnder Article 17 of the GDPR (Right to Erasure), please permanently delete my account and all associated personal data linked to: ${targetIdentifier}.\n\nPlease confirm once the erasure is complete.\n\nThank you.`;
+      gdprSubtitle.textContent = platform + (isVi ? ' · Mẫu yêu cầu xóa dữ liệu Điều 17' : ' · Article 17 Right to Erasure');
+      gdprToInput.value = email;
+      gdprSubjectInput.value = subject;
+      gdprBodyInput.value = body;
+      mailtoGdprLink.href = 'mailto:' + encodeURIComponent(email) + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      copyGdprLabel.textContent = t('copy');
+      gdprBackdrop.hidden = false;
+    }
+    closeGdprBtn.addEventListener('click', () => { gdprBackdrop.hidden = true; });
+    gdprBackdrop.addEventListener('click', (e) => { if (e.target === gdprBackdrop) gdprBackdrop.hidden = true; });
+    copyGdprBtn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(gdprBodyInput.value); copyGdprLabel.textContent = t('copied'); } catch { copyGdprLabel.textContent = t('copied'); }
+    });
+
+    clearSessionBtn.addEventListener('click', () => {
+      cleanedState = {};
+      saveCleaned(cleanedState);
+      lastScan = null;
+      try { localStorage.removeItem('traceclean_last_scan'); } catch {}
+      scanStatusText.textContent = t('statusCleared');
+      renderPlatforms();
+    });
+
+    // Scan
+    scanForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const raw = identifierInput.value.trim();
+      const validation = validateIdentifier(raw, 'auto');
+      if (!validation.ok) { scanStatusText.textContent = t('statusInvalid'); return; }
+      const identifier = validation.value;
+      currentMode = validation.detected || (identifier.includes('@') ? 'email' : 'phone');
+      syncInputUi();
+
+      if (scanAbort) scanAbort.abort();
+      scanAbort = new AbortController();
+      const network = networkMode.value === 'relay' ? 'relay' : 'browser';
+      if (network === 'relay') scanStatusText.textContent = t('relayHint');
+
+      scanProgressDialog.hidden = false;
+      scanStatusText.textContent = t('scanRunningTitle') + '0 / ' + allPlatforms().length;
+      scanDialogTarget.textContent = identifier + ' · ' + (network === 'relay' ? 'Local Relay' : 'Client-Network');
+      scanProgressIcon.textContent = 'sync';
+      scanProgressPct.textContent = '0%';
+      scanProgressBarFill.style.width = '0%';
+      scanProgressBarTrack.setAttribute('aria-valuenow', '0');
+      scanCurrentSite.textContent = t('checkingPrefix') + '…';
+      scanCounters.textContent = `0 / ${allPlatforms().length}`;
+      const btnLabel = scanSubmitBtn.querySelector('[data-i18n="scanButton"]');
+      if (btnLabel) btnLabel.textContent = t('scanningButton');
+
+      const resultsById = {};
+      try {
+        const scan = await runScan({
+          identifier,
+          mode: currentMode,
+          network,
+          relayUrl: 'http://localhost:8787',
+          platforms: allPlatforms(),
+          signal: scanAbort.signal,
+          onProgress: ({ index, total, platform, result, counts }) => {
+            resultsById[platform.id] = result;
+            const pct = Math.round((counts.checked / total) * 100);
+            scanProgressTitle.textContent = t('scanRunningTitle') + counts.checked + ' / ' + total;
+            scanProgressPct.textContent = pct + '%';
+            scanProgressBarTrack.setAttribute('aria-valuenow', String(pct));
+            scanProgressBarFill.style.width = pct + '%';
+            scanCurrentSite.textContent = t('checkingPrefix') + platform.name + ' (' + platform.category + ')';
+            scanCounters.textContent = `${counts.checked} / ${total} · ${counts.found} ${t('found').toLowerCase()} · ${counts.manual} manual · ${counts.inconclusive} inconclusive`;
+            // live-update the row
+            const row = platformGrid.querySelector(`[data-platform-id="${platform.id}"]`);
+            if (row) { row.dataset.status = result.status; const label = row.querySelector('header span.font-body.text-label-sm'); if (label) { label.textContent = '• ' + statusLabel(result.status); label.className = `font-body text-label-sm ${statusClass(result.status)}`; } }
+          }
+        });
+        lastScan = { ...scan, resultsById };
+        try { localStorage.setItem('traceclean_last_scan', JSON.stringify({ identifier: scan.identifier, finishedAt: scan.finishedAt, resultsById })); } catch {}
+        scanProgressIcon.textContent = 'check_circle';
+        scanProgressTitle.textContent = t('scanDoneTitle', { checked: scan.counts.checked, total: scan.total });
+        scanCurrentSite.textContent = t('lastCheckedPrefix') + ((allPlatforms()[allPlatforms().length-1]?.name) || '');
+        scanStatusText.textContent = `${scan.counts.found} found · ${scan.counts.inconclusive} inconclusive · ${scan.counts.manual} manual · ${scan.counts.rate_limited} rate-limited`;
+      } catch (err) {
+        if (!(err && err.name === 'AbortError')) {
+          scanStatusText.textContent = 'Scan error: ' + (err && err.message ? err.message : String(err));
+        } else {
+          scanStatusText.textContent = t('statusIdle');
+        }
+      } finally {
+        const btnLabel2 = scanSubmitBtn.querySelector('[data-i18n="scanButton"]');
+        if (btnLabel2) btnLabel2.textContent = t('scanButton');
+        setTimeout(() => { scanProgressDialog.hidden = true; }, 500);
+        scanAbort = null;
+        renderPlatforms();
+      }
+    });
+
+    cancelScanBtn.addEventListener('click', () => { 
+      if (scanAbort) scanAbort.abort(); 
+      scanProgressDialog.hidden = true; 
+      const bl = scanSubmitBtn.querySelector('[data-i18n="scanButton"]');
+      if (bl) bl.textContent = t('scanButton');
+    });
+
+    // Restore last scan
+    try {
+      const saved = JSON.parse(localStorage.getItem('traceclean_last_scan') || 'null');
+      if (saved && saved.resultsById) { lastScan = saved; }
+    } catch {}
+
+    // Fix metric IDs (static HTML used no ids for easy/gdpr values)
+    (function fixMetricIds(){
+      const cards = Array.from(document.querySelectorAll('[aria-label="Scan summary"] article'));
+      if (cards[2]) { const p = cards[2].querySelector('p.tabular-nums, p'); if (p && !p.id) p.id = 'metric-easy-val'; }
+      if (cards[3]) { const p = cards[3].querySelector('p.tabular-nums, p'); if (p && !p.id) p.id = 'metric-gdpr-val'; }
+    })();
+
+    // ensure "found" chip exists before first render
+    (function ensureFoundChip(){
+      const chips = Array.from(document.querySelectorAll('.filter-chip'));
+      const has = chips.some(c => c.dataset.filter === 'found');
+      if (!has) {
+        const allChip = chips.find(c => c.dataset.filter === 'all');
+        if (allChip) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.dataset.filter = 'found';
+          btn.className = 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-md hover:bg-light-surface-variant transition-colors duration-state-change';
+          btn.innerHTML = '<span>Found (0)</span>';
+          allChip.insertAdjacentElement('afterend', btn);
+        }
+      }
+    })();
+    document.querySelector('.filter-chip').parentElement.addEventListener('click', (e) => {
+      const chip = e.target.closest('.filter-chip');
+      if (!chip) return;
+      setActiveFilter(chip.dataset.filter);
+    });
+
+    // Catalog wiring
+    async function initCatalog() {
+      try {
+        const idx = await loadCatalogIndex();
+        catalogCategory.innerHTML = `<option value="all">${t('allCategories')}</option>` + idx.categories.map(c => `<option value="${escapeAttr(c.name)}">${escapeHtml(c.name)} (${c.count})</option>`).join('');
+        // preload a few popular categories
+        for (const name of ['Social network','Developer','Email & messaging','Recruitment & jobs','Shopping & marketplace','Entertainment & streaming']) {
+          await loadCatalogCategory(name);
+        }
+        renderCatalog();
+      } catch (e) {
+        catalogCount.textContent = 'Catalog unavailable (offline). You can still add a custom website below.';
+      }
+    }
+    catalogCategory.addEventListener('change', async () => {
+      const v = catalogCategory.value;
+      if (v !== 'all' && !catalogLoadedCats.has(v)) { await loadCatalogCategory(v); }
+      catalogVisible = 40; renderCatalog();
+    });
+    catalogSearch.addEventListener('input', async () => {
+      // ensure we have data to search
+      if (catalogEntries.length < 200) { try { await loadAllCatalog(); } catch {} }
+      catalogVisible = 40; renderCatalog();
+    });
+    catalogLoadMore.addEventListener('click', () => { catalogVisible += 60; renderCatalog(); });
+
+    addCustomSiteBtn.addEventListener('click', () => {
+      const raw = customSiteInput.value.trim();
+      const domain = normalizeDomain(raw);
+      if (!domain) { customSiteMsg.textContent = t('addSiteInvalid'); return; }
+      const name = domain.replace(/^www\./,'').split('.')[0];
+      const display = name.charAt(0).toUpperCase() + name.slice(1);
+      const url = /^https?:\/\//i.test(raw) ? raw : 'https://' + domain;
+      addPlatformToScan({ name: display, url, difficulty: 'hard', category: 'Custom', gdprEmail: null, note: (currentLang==='vi' ? 'Website do bạn thêm. Kiểm tra thủ công liên kết xóa tài khoản/quyền riêng tư.' : 'Custom site you added. Check its privacy/delete-account page manually.'), check: { type: 'manual' } });
+      customSiteInput.value = '';
+    });
+    customSiteInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); addCustomSiteBtn.click(); } });
+
+    applyLanguage(currentLang);
+    initCatalog();
+  </script>
+
+
+</body></html>
